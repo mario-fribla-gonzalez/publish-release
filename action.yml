@@ -1,0 +1,32 @@
+name: "Publish Release"
+description: "Promote a pre-release version of an application to GitHub, including generating a changelog and uploading assets."
+author: "Devops Mario Fribla Gonzalez"
+inputs:
+  token:
+    description: "GitHub token to authenticate the action."
+    required: false
+    default: "${{ github.token }}"
+  commit-sha:
+    description: "Commit SHA to release."
+    required: true
+    default: "${{ github.sha }}"
+  nrelease-version:
+    description: "Version del Release."
+    required: true
+    default: "0.0.0"
+outputs:
+  artifact-prefix:
+    description: "Prefix for the release asset to be generated."
+    value: ${{ steps.main.outputs.artifact-prefix }}
+  artifact-extension:
+    description: "Extension of the release asset to be generated."
+    value: ${{ steps.main.outputs.artifact-extension }}
+  release-tag:
+    description: "The version of the release that was generated."
+    value: ${{ steps.main.outputs.release-tag }}
+runs:
+  using: "node20"
+  main: "dist/index.js"
+branding:
+  color: "green"
+  icon: "package"

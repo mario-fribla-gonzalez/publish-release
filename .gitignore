@@ -1,0 +1,10 @@
+*
+!**/
+!.gitignore
+!*.yml
+!*.sh
+!*.ps1
+!*.js
+!*.json
+!*.md
+node_modules/
