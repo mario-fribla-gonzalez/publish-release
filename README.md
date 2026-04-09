@@ -1,6 +1,6 @@
 # Publish Release Action
 
-Acción de GitHub para publicar releases y artefactos en BCI Seguros.
+Acción de GitHub para publicar releases y artefactos.
 
 ## Descripción
 
@@ -51,10 +51,6 @@ jobs:
 - Los artefactos deben existir antes de ejecutar la acción.
 - Puedes personalizar la lógica de publicación modificando los scripts del action.
 
----
-Equipo DevOps BCI Seguros
-
-
 ## Post-Notas
 
 Para realizar cambios en el repositorio, deberas generar la versión de distribución de este Nodejs.
@@ -69,5 +65,8 @@ Para realizar cambios en el repositorio, deberas generar la versión de distribu
 - Se debera validar que se haya creado nuevamente el directorio **dist/**.
 - Relizar el Commit y el Push al Repositorio para reflajar los cambios.
 - Una vez en el GitHub, ReCrear o crear un nuevo el Release para que los cambios sean considerados.
+
+---
+DevOps Mario Fribla Gonzalez
 
 
